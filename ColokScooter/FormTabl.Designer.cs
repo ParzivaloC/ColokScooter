@@ -50,7 +50,7 @@
             // 
             toolStripButtonLoad.DisplayStyle = ToolStripItemDisplayStyle.Text;
             toolStripButtonLoad.Name = "toolStripButtonLoad";
-            toolStripButtonLoad.Size = new Size(81, 24);
+            toolStripButtonLoad.Size = new Size(46, 24);
             toolStripButtonLoad.Text = "Load";
             toolStripButtonLoad.Click += ToolStripButtonLoad_Click;
             // 
